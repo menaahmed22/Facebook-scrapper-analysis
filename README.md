@@ -108,10 +108,12 @@ AI-generated insights
 facebook_performance_report.pdf → final report
 
 # Examples of Analysis charts 
-<img width="2000" height="600" alt="Average Type post engaged " src="https://github.com/user-attachments/assets/12a1adb0-ee7e-495f-b535-c07db732703b" />
-<img width="640" height="480" alt="Distribution of Comments" src="https://github.com/user-attachments/assets/9c7c99d1-9744-42d5-8adb-b8f77b2fa07c" />
-<img width="640" height="480" alt="Distribution of likes" src="https://github.com/user-attachments/assets/99908ecb-9b93-4eec-980d-e783d5ab851c" />
-<img width="1200" height="600" alt="Post Performance" src="https://github.com/user-attachments/assets/d91bfeeb-3f8c-4449-bf83-4f53fec329b3" />
+<img width="400" height="200" alt="Average Type post engaged " src="https://github.com/user-attachments/assets/12a1adb0-ee7e-495f-b535-c07db732703b" />
+<img width="400" height="200" alt="Post Performance" src="https://github.com/user-attachments/assets/d91bfeeb-3f8c-4449-bf83-4f53fec329b3" />
+
+
+<img width="400" height="200" alt="Distribution of Comments" src="https://github.com/user-attachments/assets/9c7c99d1-9744-42d5-8adb-b8f77b2fa07c" />
+<img width="400" height="100" alt="Distribution of likes" src="https://github.com/user-attachments/assets/99908ecb-9b93-4eec-980d-e783d5ab851c" />
 
 
 
