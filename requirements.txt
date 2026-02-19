@@ -1,0 +1,9 @@
+google-genai
+wkhtmltopdf
+pdfkit
+apify-client 
+pydantic==2.11.9  
+reportlab
+markdown
+streamlit
+pyngrok
